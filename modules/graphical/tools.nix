@@ -3,7 +3,7 @@
     { pkgs, ... }:
     {
       home.packages = with pkgs; [
-        discord
+        #discord
         obsidian
         element-desktop
 
@@ -29,8 +29,8 @@
     };
 
   nixpkgs.allowedUnfreePackages = [
-    "discord"
-    "discord-unwrapped"
+    #"discord"
+    #"discord-unwrapped"
     "obsidian"
   ];
 }

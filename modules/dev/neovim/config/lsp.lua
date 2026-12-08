@@ -64,15 +64,15 @@ vim.lsp.config('lua_ls', {
   }
 })
 
---vim.lsp.enable('omnisharp')
---vim.lsp.config('omnisharp', {
---  cmd = { "OmniSharp", "--languageserver", "--hostPID", tostring(vim.fn.getpid()) },
---  handlers = {
---    ["textDocument/definition"] = require('omnisharp_extended').handler,
---  },
---  organize_imports_on_format = false,
---  enable_import_completion = false,
---})
+vim.lsp.enable('omnisharp')
+vim.lsp.config('omnisharp', {
+  cmd = { "OmniSharp", "--languageserver", "--hostPID", tostring(vim.fn.getpid()) },
+  handlers = {
+    ["textDocument/definition"] = require('omnisharp_extended').handler,
+  },
+  organize_imports_on_format = false,
+  enable_import_completion = false,
+})
 
 
 --vim.lsp.enable('ccls')

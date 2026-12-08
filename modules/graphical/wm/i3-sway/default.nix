@@ -197,13 +197,15 @@
             }
             // lib.optionalAttrs (osConfig.wm == "i3") { notification = false; }
           )
-          (
-            {
-              command = "discord --start-minimized";
-              always = false;
-            }
-            // lib.optionalAttrs (osConfig.wm == "i3") { notification = false; }
-          )
+          /*
+            (
+              {
+                command = "discord --start-minimized";
+                always = false;
+              }
+              // lib.optionalAttrs (osConfig.wm == "i3") { notification = false; }
+              )
+          */
         ];
         focus.followMouse = false;
         floating = {
