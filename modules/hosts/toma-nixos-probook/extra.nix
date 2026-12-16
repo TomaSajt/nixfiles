@@ -65,6 +65,20 @@
         };
       */
 
+      services.mysql = {
+        enable = true;
+        package = pkgs.mariadb;
+        ensureUsers = [
+          {
+            name = "toma";
+            ensurePermissions = {
+              "*.*" = "ALL";
+            };
+          }
+        ];
+        ensureDatabases = [ "epicdb" ];
+      };
+
       # Enable touchpad support (with natural scrolling)
       services.libinput = {
         enable = true;
